@@ -1,0 +1,1168 @@
+{
+ "summary": "Every picture is generated. None is a photograph, and none shows something that exists or was sold. They carry a mark that says so inside the file.",
+ "license": "Made for this demo with the account of the project owner. The terms of the tool apply.",
+ "redistribution": "They are pictures of a made-up shop, for the demo and the starter. Replace them before you sell anything.",
+ "processing": "Resized to 480, 960, 1600 and 2400 px below the full width and saved as WebP by scripts/pictures.mjs. The nine pots from above are cut from one picture. A small stain on the butter yellow plate was covered with glaze from beside it. No colour was changed.",
+ "checked": "2026-12-24",
+ "pictures": [
+  {
+   "file": "chart-wide.png",
+   "shows": "chart-wide",
+   "pictures": [
+    "chart-wide"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "f2eea878-a195-4a61-b8af-2f6c64ca7e65",
+   "date": "2026-12-24",
+   "resolution": "4k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "e4f0014f958496fff4420753e5f6a8dae4e4203e95d506b516d8da02e791e645",
+   "prompt": "The same nine pot candles from the reference picture, the identical design with eight broad lobes, ivory wax and one unlit wick each, photographed again exactly from overhead on the same pale washed linen in the same soft window light from the upper left, now for a wide picture. Two neat rows across the full width: five pots in the upper row, four pots in the lower row, the lower ones standing exactly between the upper ones like bricks. All nine pots are the same size, evenly spaced, large, fully inside the frame. Upper row left to right: butter yellow, sage green, dusty rose, pale sky blue, milk white. Lower row left to right: deep plum, soft apricot, dark moss green, ink blue-black. A quiet strip of empty linen along the top edge. Soft shadows to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no props."
+  },
+  {
+   "file": "chart-tall.png",
+   "shows": "chart-tall",
+   "pictures": [
+    "chart-tall"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "c6d033ab-5735-4091-9a3a-fcef1cf0b553",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "627939b0189d2e64505115a77f6d8cbb04a32ae428158075b4b8ff9b47e6f038",
+   "prompt": "The same nine pot candles from the reference picture, identical eight-lobed design, ivory wax, one unlit wick each, photographed again exactly from overhead on the same pale washed linen in the same soft window light from the upper left, now for a tall phone picture. Three neat rows of three, large, almost filling the width from side to side with a small even margin, evenly spaced, all the same size. The three rows sit in the middle of the picture; the top quarter and the bottom quarter show only quiet pale linen. Colours: butter yellow, sage green, dusty rose; pale sky blue, milk white, deep plum; soft apricot, dark moss green, ink blue-black. Soft shadows to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no props."
+  },
+  {
+   "file": "linen-side.png",
+   "shows": "linen",
+   "pictures": [
+    "linen"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "b400936b-80c6-46c2-aab6-b8829638c905",
+   "date": "2026-12-24",
+   "resolution": "4k",
+   "references": [
+    "pot-butter"
+   ],
+   "sha256": "4874ce9e05dfbffa810c17c3b402df24b96485dd63409218aa3bfce6a984bd13",
+   "prompt": "The same set as the picture, photographed a moment later without the pot: only the empty pale washed linen cloth, wide, from the same camera angle about 30 degrees down, the same soft window light from the upper left, the same light grey at the top fading gently out of focus and the same slightly warmer sharp weave in the foreground, the same soft folds. Calm, even, bright, no strong shadow, no dark corners, nothing standing on it. Real photograph. No objects, no text."
+  },
+  {
+   "file": "linen-top.png",
+   "shows": "linen-above",
+   "pictures": [
+    "linen-above"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "ecf9aae0-af1f-4ebf-a4e2-120ff5a3c9e5",
+   "date": "2026-12-24",
+   "resolution": "4k",
+   "references": [
+    "plate-sage"
+   ],
+   "sha256": "03e97541e184a0eb9506357311bb9b4f965af0260266eb9edd25fd2de34ca82a",
+   "prompt": "The same set as the picture, photographed a moment later without the plate: only the empty pale washed linen cloth, wide, camera exactly overhead, the same soft window light from the upper left, the same light grey-white colour and the same soft natural creases all over. Calm, even, bright, no strong shadow, no dark corners, nothing lying on it. Real photograph. No objects, no text."
+  },
+  {
+   "file": "chart-2.png",
+   "shows": "above-butter, above-sage, above-rose, above-sky, above-milk, above-plum, above-apricot, above-moss, above-ink",
+   "pictures": [
+    "above-butter",
+    "above-sage",
+    "above-rose",
+    "above-sky",
+    "above-milk",
+    "above-plum",
+    "above-apricot",
+    "above-moss",
+    "above-ink"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "895a98df-c12d-4dda-8b2c-ce77bf4676f7",
+   "date": "2026-12-24",
+   "resolution": "4k",
+   "references": [],
+   "sha256": "6fa53b02430da0cb331cecb5e1f177c1ca7a45b722fd9b645bb167600c1f7c05",
+   "prompt": "Overhead photograph taken straight down on a table covered with pale grey-white washed linen, softly creased. Nine ceramic candles in a loose, slightly imperfect three by three arrangement, all the same handmade design in nine glaze colours: low round pots 9 cm wide with a thick wall shaped into ten broad soft lobes, giving a rounded scalloped rim seen from above. Glossy satin glaze, a little thinner and paler on the edges of the lobes, small hand-made irregularities. Ivory plant wax, level and smooth, one short cotton wick each, unlit. Colours, row by row: butter yellow, sage green, dusty rose; pale sky blue, milk white, deep plum; soft apricot, dark moss green, ink charcoal. The pots are large in the picture, with a hand's width between them. Gentle north window light from the upper left, soft long shadows to the lower right, neutral cool white balance, fine fabric texture, 90 mm lens, f/8. A real, quiet, premium catalogue photograph. No text, no letters, no logo, no label, no props."
+  },
+  {
+   "file": "plate-sage.png",
+   "shows": "plate-sage",
+   "pictures": [
+    "plate-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "61cdc304-452f-40a7-86cc-06d595313f16",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "plates"
+   ],
+   "sha256": "0252c54710afc2c2f5cfffb4d0c952e663c8bd65850f5b485e0c08328f824d18",
+   "prompt": "Same shoot, camera exactly overhead, same pale washed linen, same soft window light from the upper left. Only one plate now: the sage green eight-lobed plate from the picture, alone in the middle of the frame, whole, taking up about two thirds of the width, the identical design with the same thick rounded rim of eight broad lobes, the same round well and the same sage green satin glaze with paler edges. Soft shadow to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "plate-rose2.png",
+   "shows": "plate-rose",
+   "pictures": [
+    "plate-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "75824dee-801a-40c4-b551-c6d955a1f22b",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "plates",
+    "plate-sage"
+   ],
+   "sha256": "cf696c5d5b5d4c12ede62a8372d0a89d2c8a7a24a59bf9d8c66664d00d006657",
+   "prompt": "Same shoot, camera exactly overhead, same pale washed linen, same soft window light from the upper left. Only one plate now: the dusty rose eight-lobed plate from the bottom right of the first picture, in exactly its light warm pink glaze, not brown and not mauve, alone in the middle of the frame, whole, at the same size and place as the plate in the second picture. The identical design with the same thick rounded rim of eight broad lobes and the same round well, satin glaze with paler edges. Soft shadow to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "plate-butter2.png",
+   "shows": "plate-butter",
+   "pictures": [
+    "plate-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "f4553bcc-27d0-472f-afe1-0cae120ee51b",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "plates",
+    "plate-sage"
+   ],
+   "sha256": "fcc3723c76af9619f9c2a8850115d2eda0ecbe2a466c70754409406d8cd5d9f7",
+   "prompt": "Same shoot, camera exactly overhead, same pale washed linen, same soft window light from the upper left. Only one plate now: the pale butter yellow eight-lobed plate from the top left of the first picture, in exactly its light creamy yellow glaze, one even colour with no spots and no stains, alone in the middle of the frame, whole, at the same size and place as the plate in the second picture. The identical design with the same thick rounded rim of eight broad lobes and the same round well, satin glaze with paler edges. Soft shadow to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "bowl-sage.png",
+   "shows": "bowl-sage",
+   "pictures": [
+    "bowl-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "503da59e-8f2c-48c2-8df1-94ebcfa9067d",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "7e6ad51434e07a94ea3167248db2ef8011da973a6115ba289a3ed5a973faa2ff",
+   "prompt": "Same shoot, same pale washed linen, same soft window light from the upper left, same glazes as the reference. One wide low ceramic candle bowl in sage green satin glaze, 20 cm wide and 7 cm high, its thick wall shaped into twelve broad soft vertical lobes, filled with smooth ivory wax with exactly three short unlit cotton wicks set in an even triangle. Camera about 35 degrees down, 90 mm lens, the bowl centred and filling three quarters of the width, linen running up behind as the backdrop. Soft shadow to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no props."
+  },
+  {
+   "file": "bowl-rose2.png",
+   "shows": "bowl-rose",
+   "pictures": [
+    "bowl-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "f28846da-467a-4318-8d0c-6300dcb2a582",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "bowl-sage",
+    "pot-rose"
+   ],
+   "sha256": "6a2dabd0d6dd54a90755656f48d7256b0f473ace6e9d1ef5b2083ca3724c8f41",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow and crop. Only the bowl candle is another one: the identical wide lobed bowl with three wicks at exactly the same place and size, now glazed in the dusty rose of the pot in the second picture, one clean even rose glaze with thin pale edges, no green and no brown left anywhere, the same ivory wax and three wicks. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "lidded-rose.png",
+   "shows": "lidded-rose",
+   "pictures": [
+    "lidded-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "08d7a6c6-fffe-4d61-a835-3bfe6609fc09",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "ef23c11f30bc6dbece3bdd7f2ec622a2e5edab36cc494a7b58087488af04f681",
+   "prompt": "Same shoot, same pale washed linen, same soft window light from the upper left, same glazes as the reference. One ceramic candle jar with its lid, dusty rose satin glaze, 9 cm wide and 11 cm high, thick wall with eight broad soft vertical lobes, the domed lid follows the same eight lobes and has a small smooth ball as a knob. The lid leans against the jar, so the smooth ivory wax and one short unlit cotton wick inside can be seen. Camera about 30 degrees down, 90 mm lens, linen as ground and backdrop. Soft shadow to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "pillars.png",
+   "shows": "pillars",
+   "pictures": [
+    "pillars"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "3aace2e8-894d-4c49-983a-b0780420d342",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "35f9ca3902cd4cf0aa4796ee7b1ab6a8e63818e351d3c4a801559f007457bb15",
+   "prompt": "Same shoot, same pale washed linen, same soft window light from the upper left. Two solid pillar candles without any pot, made of butter yellow dyed wax, matt and slightly translucent at the edges, each a straight column whose section is a soft eight-lobed flower, so the sides carry eight broad vertical ribs. One is 18 cm tall, the other 10 cm tall, both 7 cm wide, standing side by side, each with one short unlit cotton wick. Camera about 15 degrees down, 90 mm lens, linen as ground and backdrop. Soft shadows to the lower right. Real catalogue photograph, small natural marks of the mould in the wax. No text, no letters, no logo, no label, no props."
+  },
+  {
+   "file": "taper-butter.png",
+   "shows": "dinner-butter",
+   "pictures": [
+    "dinner-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "b548ce45-4bf7-4217-8495-32db91d37f64",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "tapers"
+   ],
+   "sha256": "057c1e695077ed4debfdcbfc3e28e7b7e70a32866b0a297e7975f13e2ccbd4ef",
+   "prompt": "Same shoot, camera exactly overhead, same pale washed linen, same soft window light from the upper left. Only one pair of candles now: the two butter yellow dinner candles from the picture, the identical shape and the identical pale butter yellow wax, lying diagonally side by side in the middle of the frame, whole, joined at the tips by the same uncut loop of cotton wick. Soft shadows to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "taper-sage.png",
+   "shows": "dinner-sage",
+   "pictures": [
+    "dinner-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "6a3712cc-1d9b-4ddf-bf76-4c8dcd84ce54",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "tapers"
+   ],
+   "sha256": "06c33e5ccb24e0b27ae6d575d57465caf89f912ebdc87e8fdfa363b88588d8d4",
+   "prompt": "Same shoot, camera exactly overhead, same pale washed linen, same soft window light from the upper left. Only one pair of candles now: the two sage green dinner candles from the picture, the identical shape and the identical sage green wax, lying diagonally side by side in the middle of the frame, whole, joined at the tips by the same uncut loop of cotton wick. Soft shadows to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "taper-plum.png",
+   "shows": "dinner-plum",
+   "pictures": [
+    "dinner-plum"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "f46fee43-2b8a-4277-a845-8180fdc2fad2",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "tapers"
+   ],
+   "sha256": "c68ecbd703a98fbd8846b11acf29f172adcc82c49399016da0c66f88a71834bc",
+   "prompt": "Same shoot, camera exactly overhead, same pale washed linen, same soft window light from the upper left. Only one pair of candles now: the two deep plum dinner candles from the picture, the identical shape and the identical deep plum wax, lying diagonally side by side in the middle of the frame, whole, joined at the tips by the same uncut loop of cotton wick. Soft shadows to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "tapers.png",
+   "shows": "dinner-all",
+   "pictures": [
+    "dinner-all"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "671c6f57-d02d-40d5-aa68-b098b434e4dc",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "4b9750acf4883e2778827df779c2552afa990f26f8903c030fb7a8efc6726302",
+   "prompt": "Same shoot, camera exactly overhead, same pale washed linen, same soft window light from the upper left. Three pairs of long smooth dinner candles lying diagonally side by side on the linen, six candles in all: two butter yellow, two sage green, two deep plum, each 25 cm long, tapering gently towards the tip, joined in pairs at the tip by one uncut loop of cotton wick. Matt dyed wax. Soft shadows to the lower right, 90 mm lens. Real catalogue photograph. No text, no letters, no logo, no label, no ribbon, no props."
+  },
+  {
+   "file": "holder-taper.png",
+   "shows": "holder-apricot",
+   "pictures": [
+    "holder-apricot"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "f3b009a4-919e-437f-93b0-c802a2bba0ca",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "holder",
+    "tapers"
+   ],
+   "sha256": "d2032de517427b36a768a7a3dad43e51e02fc3167df4df1a057eb7c4a5632309",
+   "prompt": "Same shoot. The apricot eight-lobed candle holder from the first picture, identical, now holding one butter yellow dinner candle exactly like the yellow ones in the second picture: long, slim, smooth, tapering gently and evenly to a fine tip, with a short single unlit wick. It stands perfectly upright in the socket. Same linen ground and backdrop, same soft window light from the upper left, soft shadow to the right. Whole candle inside the frame with air above. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "holder-sky.png",
+   "shows": "holder-sky",
+   "pictures": [
+    "holder-sky"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "f07b0b8c-1f11-4216-862d-08b5c702d7a4",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "holder-taper",
+    "pot-sky"
+   ],
+   "sha256": "ba7267d43636a4cd7caddf60b9aa8036c01c18e5aa05b1bbe1629ad6132e7a51",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the candle holder from apricot to the pale sky blue of the pot in the second picture. Keep everything else exactly the same: same holder shape, lobes and socket, same position and size, same butter yellow dinner candle, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "plates.png",
+   "shows": "plates",
+   "pictures": [
+    "plates"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "83e009aa-9ec2-40b8-86d0-31b264a6ed28",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "05de88f7ce1f58da95fb0612fa7311b8a922a056fd79a3ab909e6d900e12de58",
+   "prompt": "Same shoot, camera exactly overhead, same pale washed linen, same soft window light from the upper left, same glazes as the reference. Three empty flat ceramic plates of one design, 16 cm wide, thick rounded rim shaped into eight broad soft lobes like a simple flower, in sage green, butter yellow and dusty rose satin glaze, slightly overlapping in a loose diagonal, all three rims well visible. Soft shadows to the lower right. Real catalogue photograph, small glaze irregularities. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "diffuser.png",
+   "shows": "diffuser",
+   "pictures": [
+    "diffuser"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "8957fede-b05c-48f1-b3c7-3f5e0a8398c3",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "d5a264c3951e6038fe66d4037aad6c1416c648d8fc6d6307f378c3408b23a2b6",
+   "prompt": "Same shoot, same pale washed linen, same soft window light from the upper left, same glazes as the reference. One ceramic scent diffuser in milk white satin glaze: a small round bottle 9 cm wide with eight broad soft vertical lobes, a short plain round neck, and seven straight natural rattan reeds fanning loosely out of the neck. Camera about 15 degrees down, 90 mm lens, bottle and all reeds inside the frame, linen as ground and backdrop. Soft shadow to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "matchpot.png",
+   "shows": "matches",
+   "pictures": [
+    "matches"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "4eb4e318-dd14-4807-9811-d4e3afd4085c",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "fd4f90386bb8fcc7deab1a02ad4e40bf514b2e02c64193757dcbe78d99f7c112",
+   "prompt": "Same shoot, same pale washed linen, same soft window light from the upper left, same glazes as the reference. One small ceramic match pot in ink charcoal satin glaze: a little cup 6 cm wide and 6 cm high with eight broad soft vertical lobes, filled with about thirty long wooden matches standing upright, with butter yellow tips. Camera about 25 degrees down, 90 mm lens, centred, linen as ground and backdrop. Soft shadow to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "hands-sky.png",
+   "shows": "hands",
+   "pictures": [
+    "hands"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "dd1b4df5-a0b4-4c99-980d-45d9e26db2d8",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "0618173553ab794652dddd4458df3597bd5e692d4b1ce060ab9ac8aad01915df",
+   "prompt": "Two adult hands, cut off at the wrists by the lower edge of the picture, holding the pot candle from the first picture, identical eight-lobed design but in the pale sky blue glaze shown at the middle left of the second picture. The hands cup it gently from below, so its real size is clear: 9 cm wide, it fits easily in two palms. Ivory wax, one unlit wick. Background: the same pale washed linen, softly out of focus. Same soft window light from the upper left. Natural skin with real texture, short bare nails, five fingers on each hand, no jewellery, no watch, no sleeves with patterns. Real photograph, 85 mm lens. No face, no text, no letters, no logo."
+  },
+  {
+   "file": "after-sky.png",
+   "shows": "after",
+   "pictures": [
+    "after"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "4f1146c8-a1ab-4262-8108-489cff4709e5",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-sky"
+   ],
+   "sha256": "6cb17775b8cd4045e13fc8e9fae523e55fd043fe4d836d70e3706c2afd4048c4",
+   "prompt": "Same shoot, same pale washed linen, same soft window light from the upper left. The same sky blue eight-lobed ceramic pot, now empty and washed clean after the candle has burned down, no wax and no wick, standing on the linen and holding a loose handful of small fresh green herb sprigs in a little water. Identical pot design and glaze. Camera about 25 degrees down, 90 mm lens, soft shadow to the lower right. Real catalogue photograph. No text, no letters, no logo, no label, no other objects."
+  },
+  {
+   "file": "dusk2.png",
+   "shows": "evening",
+   "pictures": [
+    "evening"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "seedream_5_5",
+   "job": "f8361b40-a5a4-46d3-9f80-3fcf9fc111ef",
+   "date": "2026-12-24",
+   "resolution": "4k",
+   "references": [
+    "dusk"
+   ],
+   "sha256": "f5d526727e09fe721e8f348f2cdfbe0a201b98dd6837d724af191890dfb2d77c",
+   "prompt": "Edit this picture: take the curtains away completely, so that behind the table there is only a plain, softly lit bare wall in the same warm grey brown, out of focus, with the last cool blue daylight falling on it from the left. Keep everything else exactly the same: the same two lit candles, flames, glazes, table, cloth, light, shadows and crop. No curtain, no fabric behind the candles, no text."
+  },
+  {
+   "file": "table2.png",
+   "shows": "table",
+   "pictures": [
+    "table"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "afc10a96-fff2-4b2d-a52e-074acaf63b6e",
+   "date": "2026-12-24",
+   "resolution": "4k",
+   "references": [
+    "table",
+    "plates",
+    "chart-2",
+    "bowl-sage"
+   ],
+   "sha256": "cc205e52c7d9126eaa4501aa681ccf22759f9a82fce160186975e9c886005ac5",
+   "prompt": "The same overhead table as the first picture, on the same pale washed linen in the same soft window light from the upper left, photographed exactly from above. Important: every plate is exactly the plate design of the second picture: a completely flat round centre, one fine raised ring, and a flat wide rim with eight soft petal lobes at the outer edge, no deep segments, not a bowl. Pots are the eight-lobed pots of the third picture. The wide bowl is the sage bowl of the fourth picture with three wicks. On the table, large and well apart: a butter yellow pot on a sage green plate at the left; a deep plum pot on a dusty rose plate at the upper right; a pale sky blue pot on a butter yellow plate at the lower right; the sage three-wick bowl in the upper middle; a pair of long slim butter yellow tapered dinner candles lying side by side at a slant in the lower middle; a small ink blue-black cup of long matches with yellow tips near the lower left. All unlit. Real premium catalogue photograph. No text, no letters, no logo, no label, no food, no flowers, no hands."
+  },
+  {
+   "file": "pot-butter.png",
+   "shows": "pot-butter",
+   "pictures": [
+    "pot-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "181c9663-f86d-4710-a8f4-4f4008a07493",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "chart-2"
+   ],
+   "sha256": "21b8159ed9ba83ccd1590432add9d1486074606eea735f38fe503c6dbb546c6a",
+   "prompt": "Same shoot, same pale washed linen, same soft window light from the upper left. One single butter yellow pot candle from the reference picture, the identical design: low round ceramic pot, 9 cm wide and 7 cm high, thick wall with exactly eight broad soft vertical lobes running from rim to foot, satin gloss glaze, ivory wax, one short unlit cotton wick. Seen from the front and slightly above, camera about 30 degrees down, 90 mm lens, the pot centred in the frame and filling two thirds of the width, the linen running softly up behind it as the backdrop, out of focus far behind. Soft shadow to the lower right. Real catalogue photograph, true colour, tiny glaze irregularities. No text, no letters, no logo, no label, no props."
+  },
+  {
+   "file": "pot-sage.png",
+   "shows": "pot-sage",
+   "pictures": [
+    "pot-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "4f77aeef-599b-4479-b02e-f49a40e6d83c",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "7043ec82282af69582e763356c69466ce99b724078493efc875649e7a13ca181",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the sage green of the pot in the top middle of the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "pot-rose.png",
+   "shows": "pot-rose",
+   "pictures": [
+    "pot-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "9cccf0a8-1ae7-48bb-a487-f699c7cd077b",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "84ff2a634b2b34c791c9e33e1eea0b77a8df78856c77d5522fb4d87bd81429fe",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the dusty rose of the pot in the top right of the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "pot-sky.png",
+   "shows": "pot-sky",
+   "pictures": [
+    "pot-sky"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "65fd49b0-e60f-45f2-a8ba-adfcd4fac98e",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "8b32d23ed60250090f04f5ce5d8857b76ae4ba7154d50edd1c9f403ca494caa0",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the pale sky blue of the pot in the middle left of the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "pot-milk.png",
+   "shows": "pot-milk",
+   "pictures": [
+    "pot-milk"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "39f28617-af7a-40af-86e8-450f00f4b0db",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "6798745f8a4a4b12fa3e5d471c6fb23449cffc9bf5b37b46dfb3b3614edd4ac4",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the milk white of the pot in the exact centre of the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same linen, folds, light, shadow and crop. The glaze keeps its satin shine. No text."
+  },
+  {
+   "file": "pot-plum.png",
+   "shows": "pot-plum",
+   "pictures": [
+    "pot-plum"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "79322c5b-87c7-49ed-b4b9-8db34a0f72d2",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "377633d9bfe22637188b9669f1be311ea7beab9cfc22a6ea0f635f6a2fed6237",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the deep plum of the pot in the middle right of the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "pot-apricot.png",
+   "shows": "pot-apricot",
+   "pictures": [
+    "pot-apricot"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "d952566a-ffd7-4914-874c-843917fea3c9",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "e49ef106da65d418b806189c1bde813684448b41b4c0a77522cb5710e1ed1a69",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the soft apricot of the pot in the bottom left of the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "pot-moss.png",
+   "shows": "pot-moss",
+   "pictures": [
+    "pot-moss"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "b5bf55ea-79f2-490f-93c1-57b09571d57d",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "94e6f3082e59917dd870868f3d1f52311395f9c17a043c33979f20a5448cd9d3",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the dark moss green of the pot in the bottom middle of the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "pot-ink.png",
+   "shows": "pot-ink",
+   "pictures": [
+    "pot-ink"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "cf73b496-641c-43f3-a6d3-8cea9148477c",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "abd36570f0a50b58689022fc51035a8843b93e95011eaf26e113e98369c58384",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the ink blue-black of the pot in the bottom right of the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "scent-fig.png",
+   "shows": "scent-fig",
+   "pictures": [
+    "scent-fig"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "0f431672-ab34-4c92-bca1-382123869f3e",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "6be1b3a2d818164ef10d37a37ac1c3d0675ecb09e139872031c3d8a3e46c63f1",
+   "prompt": "Same shoot, same pot design as the references, now in the sage green glaze, ivory wax, one unlit wick, standing on the same pale washed linen in the lower half of a tall picture. Behind and beside it a fresh fig branch with three large green fig leaves, and one ripe fig cut in half. Camera about 35 degrees down, soft window light from the upper left, soft shadows to the lower right, calm empty linen in the upper third. Real premium still life photograph, natural colours. No text, no letters, no logo, no label."
+  },
+  {
+   "file": "scent-linen.png",
+   "shows": "scent-linen",
+   "pictures": [
+    "scent-linen"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "7ec6d9eb-a19d-481b-8fe1-a0e859311fcb",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "ca054fc295e4b8dfcdb3c7af3ebffdbe80f6be247879c4abe7ca4235798133d8",
+   "prompt": "Same shoot, same pot design as the references, now in the pale sky blue glaze, ivory wax, one unlit wick, standing on the same pale washed linen in the lower half of a tall picture. Behind it a neat stack of three folded white and pale blue cotton cloths, and two plain wooden clothes pegs lying in front. Camera about 35 degrees down, soft window light from the upper left, soft shadows to the lower right, calm empty linen in the upper third. Real premium still life photograph, natural colours. No text, no letters, no logo, no label."
+  },
+  {
+   "file": "scent-honey.png",
+   "shows": "scent-honey",
+   "pictures": [
+    "scent-honey"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "7a4504f0-30ee-4e9f-a386-7d089df4a5dd",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "5d01d4892bbcd7fe1445f8f480d9d5cdff1ceed0e3611c0edd2fd3c824ccefa9",
+   "prompt": "Same shoot, same pot design as the references, in the butter yellow glaze, ivory wax, one unlit wick, standing on the same pale washed linen in the lower half of a tall picture. Beside it a piece of real golden honeycomb on a small milk white eight-lobed plate, a little honey running out, and a few small dried chamomile flowers. Camera about 35 degrees down, soft window light from the upper left, soft shadows to the lower right, calm empty linen in the upper third. Real premium still life photograph, natural colours. No text, no letters, no logo, no label."
+  },
+  {
+   "file": "scent-rose.png",
+   "shows": "scent-rose",
+   "pictures": [
+    "scent-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "23b2c2ec-31dd-4fc5-9bde-c0f675df3d5a",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "chart-2"
+   ],
+   "sha256": "11f05b9b34c5e051777ffa0c405858a6d9e19fe40222311d839490186c9c5a6c",
+   "prompt": "Same shoot, same pot design as the references, now in the dusty rose glaze, ivory wax, one unlit wick, standing on the same pale washed linen in the lower half of a tall picture. Behind it one full open garden rose with a leafy stem in soft pink lies on the linen, with four loose petals. Camera about 35 degrees down, soft window light from the upper left, soft shadows to the lower right, calm empty linen in the upper third. Real premium still life photograph, natural colours. No text, no letters, no logo, no label."
+  },
+  {
+   "file": "pair-butter-sage.png",
+   "shows": "pair-butter-sage",
+   "pictures": [
+    "pair-butter-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "6d4925fa-19d2-4e8e-ad8d-7d67a2deb108",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pot-butter",
+    "plates"
+   ],
+   "sha256": "40268218a3a0ebc1491508da7b75deda2fe1a97fe38bdbda5d3c3f5c352589be",
+   "prompt": "Same shoot. The butter yellow pot candle from the first picture standing in the middle of the sage green eight-lobed plate from the second picture, on the same pale washed linen. Identical designs. Pot 9 cm wide, plate 16 cm wide. One unlit wick. Camera about 40 degrees down, 90 mm lens, soft window light from the upper left, soft shadow to the lower right. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-butter-butter3.png",
+   "shows": "pair-butter-butter",
+   "pictures": [
+    "pair-butter-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "e4303d91-c980-4aee-9c8d-759fc7e3d053",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "plate-butter"
+   ],
+   "sha256": "4124c4c01816c9cb1483a7e580c195ac53e5d19e47e73b026b4a6805726c2154",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow and crop, with the same butter yellow pot candle at exactly the same place and size. Only the plate under it is another one: the pale creamy butter yellow plate from the second picture, the identical eight-lobed design at exactly the same place and size as the green plate, its glaze light and clear yellow also inside the well and on the rim, not khaki, not grey and not ochre. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-butter-rose3.png",
+   "shows": "pair-butter-rose",
+   "pictures": [
+    "pair-butter-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "ff741f54-ab7e-4136-8f0a-634b9d18430c",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "plate-rose2"
+   ],
+   "sha256": "e4a782f099b8e2e994e698a8440ef44c746b2105c1e55bd09876dce1de6f4350",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow and crop, with the same butter yellow pot candle at exactly the same place and size. Only the plate under it is another one: the light warm dusty pink plate from the second picture, the identical eight-lobed design at exactly the same place and size as the green plate, its glaze light warm pink also inside the well, not brown and not mauve. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-sage-sage.png",
+   "shows": "pair-sage-sage",
+   "pictures": [
+    "pair-sage-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "58eb6e59-adbf-48b7-8f1c-cc91f8ee5069",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "pot-sage"
+   ],
+   "sha256": "0cf623be7b4e2bc45d5dd07a3d92aaf911d77a2455cb6ea98b9dfb0a3ad8839e",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the sage green of the pot in the second picture, the same green as the plate under it. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same sage green plate, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "duo-sage-butter.png",
+   "shows": "pair-sage-butter",
+   "pictures": [
+    "pair-sage-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "198110e2-8098-4882-b5a5-5e59b0659e30",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-butter3",
+    "pot-sage"
+   ],
+   "sha256": "e95247c21457967850f914049e882db311bf41c0cf4618c8a351131b7d59cf10",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same pale butter yellow plate. Only the pot candle on the plate is another one: the sage green pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that sage green with no yellow left on it, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-sage-rose.png",
+   "shows": "pair-sage-rose",
+   "pictures": [
+    "pair-sage-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "e7395f7c-7b33-4d83-b681-4b5ef126175d",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-rose3",
+    "pot-sage"
+   ],
+   "sha256": "a5af9c0ad7bdddb778871da0acee20f210ff6f3b1bf09fcb367155961bfacfac",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same dusty pink plate. Only the pot candle on the plate is another one: the sage green pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that sage green with no yellow left anywhere, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-rose-sage2.png",
+   "shows": "pair-rose-sage",
+   "pictures": [
+    "pair-rose-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "ad97ec3c-18bc-4630-9008-67d2b802221c",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "pot-rose"
+   ],
+   "sha256": "8ee1023abfd4b7eb5c28605e8192916320c7db746ace2c16b54190ad52856431",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same sage green plate. Only the pot candle on the plate is another one: the dusty rose pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that rose with no yellow and no green left on it, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-rose-butter.png",
+   "shows": "pair-rose-butter",
+   "pictures": [
+    "pair-rose-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "ff6dd517-6b64-4e04-809e-bfc85165953e",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-butter3",
+    "pot-rose"
+   ],
+   "sha256": "4e09f6fc597bec5a3b3409a1be099b088396018e54bbf1fae2fab3bc9f12c951",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same pale butter yellow plate. Only the pot candle on the plate is another one: the dusty rose pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that rose with no yellow left on it, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-rose-rose.png",
+   "shows": "pair-rose-rose",
+   "pictures": [
+    "pair-rose-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "e28dc190-2ea2-4167-aadf-f2d2ee0efd83",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-rose3",
+    "pot-rose"
+   ],
+   "sha256": "de5adaa10ea5582b8892a9f8f7e3ce81f2cec7e99ff623c77382dfb83728f20d",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same dusty pink plate. Only the pot candle on the plate is another one: the dusty rose pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that rose with no yellow left anywhere, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-sky-sage.png",
+   "shows": "pair-sky-sage",
+   "pictures": [
+    "pair-sky-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "fa1acd5f-a45e-43ac-a73f-07503f243e67",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "pot-sky"
+   ],
+   "sha256": "d6f3e91d95e737799b623d9b5c407132c3a66f9162692bc212ffb0d8ead4a3e2",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the pale sky blue of the pot in the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same sage green plate, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "duo-sky-butter.png",
+   "shows": "pair-sky-butter",
+   "pictures": [
+    "pair-sky-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "896f6335-fd33-4aaf-8b9b-ff2877d784db",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-butter3",
+    "pot-sky"
+   ],
+   "sha256": "03549399fcaf5ffb829a3e58af350a75b8f9a3b74c767d6884b7efe734d75688",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same pale butter yellow plate. Only the pot candle on the plate is another one: the pale sky blue pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that sky blue with no yellow left on it, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-sky-rose.png",
+   "shows": "pair-sky-rose",
+   "pictures": [
+    "pair-sky-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "a5c3f9c1-304d-4d62-86bb-f510a169fd35",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-rose3",
+    "pot-sky"
+   ],
+   "sha256": "04c047761eb96f45c8d11f5fcda0592dfd651b336fa541a0a9bd7ffa8987170a",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same dusty pink plate. Only the pot candle on the plate is another one: the pale sky blue pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that sky blue with no yellow left anywhere, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-milk-sage.png",
+   "shows": "pair-milk-sage",
+   "pictures": [
+    "pair-milk-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "05425016-d94d-486e-88e5-aa9745ed2792",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "pot-milk"
+   ],
+   "sha256": "818c930b7033567f9bf1d85e90cfaad87edecc03964ebe086d1b0e87983bc52e",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the warm milk white of the pot in the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same sage green plate, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "duo-milk-butter.png",
+   "shows": "pair-milk-butter",
+   "pictures": [
+    "pair-milk-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "a7060aef-f2c0-49b5-a873-0c509f805bce",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-butter3",
+    "pot-milk"
+   ],
+   "sha256": "487501a16847e92befc3912d05fa61a35b45e6416a5c65a11a385e0aa1b2537c",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same pale butter yellow plate. Only the pot candle on the plate is another one: the milk white pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that milk white with no yellow left on it, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-milk-rose.png",
+   "shows": "pair-milk-rose",
+   "pictures": [
+    "pair-milk-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "7e8d1c53-4fcb-42b8-b83f-4ededc5cfbe9",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-rose3",
+    "pot-milk"
+   ],
+   "sha256": "e7a24ea2bee37b47a1824f13b04fc3d6aabd50ab090bf94ba1c00e47d2e0cc6a",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same dusty pink plate. Only the pot candle on the plate is another one: the milk white pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that milk white with no yellow left anywhere, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-plum-sage.png",
+   "shows": "pair-plum-sage",
+   "pictures": [
+    "pair-plum-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "5a1bb5bc-9592-46d2-9e10-27c9c6be844e",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "pot-plum"
+   ],
+   "sha256": "9448340e4c764a922219941c23159c366e95ef393acb58b768a1166fb3fa5e35",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the deep plum of the pot in the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same sage green plate, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "duo-plum-butter.png",
+   "shows": "pair-plum-butter",
+   "pictures": [
+    "pair-plum-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "6dac926b-363c-4470-a6e3-d5879dba7f5a",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-butter3",
+    "pot-plum"
+   ],
+   "sha256": "3a187cef9f9e5e0fd784d94c21768f5430957bd6c6866657b5e036d1b14dccd0",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same pale butter yellow plate. Only the pot candle on the plate is another one: the dark plum pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that dark plum with no yellow left on it, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-plum-rose.png",
+   "shows": "pair-plum-rose",
+   "pictures": [
+    "pair-plum-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "e7be95a3-542b-4331-abaa-3e6b4f69bcff",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-rose3",
+    "pot-plum"
+   ],
+   "sha256": "83c41ec868711114f34d5ba7c470d49bbfa0ca5e86df7bd8b3264b5bcf6bdff5",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same dusty pink plate. Only the pot candle on the plate is another one: the dark plum pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that dark plum with no yellow left anywhere, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-apricot-sage.png",
+   "shows": "pair-apricot-sage",
+   "pictures": [
+    "pair-apricot-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "69bb31c5-d881-4a15-96d8-24116953e2af",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "pot-apricot"
+   ],
+   "sha256": "e228c3e84de0c74aad3424870f854b6f501706e049b78ebba6073504a6aec176",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the soft apricot orange of the pot in the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same sage green plate, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "duo-apricot-butter.png",
+   "shows": "pair-apricot-butter",
+   "pictures": [
+    "pair-apricot-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "94f4fe12-f587-4121-87f2-c9a35e5fa47f",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-butter3",
+    "pot-apricot"
+   ],
+   "sha256": "0f35492f43953241516c2ecc0fe961cad5c97d48e4def0a6d2ca92e639359bca",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same pale butter yellow plate. Only the pot candle on the plate is another one: the apricot pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that apricot with no yellow left on it, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-apricot-rose.png",
+   "shows": "pair-apricot-rose",
+   "pictures": [
+    "pair-apricot-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "279c19b9-9604-4790-a0e2-8e0628d9cc0e",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-rose3",
+    "pot-apricot"
+   ],
+   "sha256": "c171625afeb607ec9e50731c43e555589e340e687dad71b456d7a1adb61f5c38",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same dusty pink plate. Only the pot candle on the plate is another one: the apricot pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that apricot with no yellow left anywhere, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-moss-sage.png",
+   "shows": "pair-moss-sage",
+   "pictures": [
+    "pair-moss-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "9eae9f95-6654-400e-8501-edb638964134",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "pot-moss"
+   ],
+   "sha256": "de0a56696c03ba84611861940b650c6693c8649e86ec70b4d412b80f6e5f98b4",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the dark moss green of the pot in the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same sage green plate, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "duo-moss-butter.png",
+   "shows": "pair-moss-butter",
+   "pictures": [
+    "pair-moss-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "02b7308e-9c12-422c-9492-d5b7c30981fd",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-butter3",
+    "pot-moss"
+   ],
+   "sha256": "b80d0de11d2d14ac05a522596090b156b2537a9cd052b6c11d22f17ce83d43a0",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same pale butter yellow plate. Only the pot candle on the plate is another one: the dark moss green pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that moss green with no yellow left on it, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-moss-rose.png",
+   "shows": "pair-moss-rose",
+   "pictures": [
+    "pair-moss-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "4e428fa8-5428-45af-a525-36a5babc28dc",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-rose3",
+    "pot-moss"
+   ],
+   "sha256": "76ac9f659cceb6715f9b26bce7f79e6e785eb8945f02dcc5f34f7692212bf350",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same dusty pink plate. Only the pot candle on the plate is another one: the dark moss green pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that moss green with no yellow left anywhere, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-ink-sage.png",
+   "shows": "pair-ink-sage",
+   "pictures": [
+    "pair-ink-sage"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "a584fe1d-bc77-4219-8973-f3e961cad153",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "pair-butter-sage",
+    "pot-ink"
+   ],
+   "sha256": "8789e0ded732f79a19d6603771601534d6076fe19660c2a2c6d61d96de2c109c",
+   "prompt": "Edit the first picture: change only the ceramic glaze of the pot from butter yellow to the dark ink blue-grey of the pot in the second picture. Keep everything else exactly the same: same pot shape and lobes, same position and size, same ivory wax and wick, same sage green plate, same linen, folds, light, shadow and crop. The glaze keeps its satin shine and slightly paler edges. No text."
+  },
+  {
+   "file": "duo-ink-butter.png",
+   "shows": "pair-ink-butter",
+   "pictures": [
+    "pair-ink-butter"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "a8722d84-5047-41f6-81a5-0337b5201b4e",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-butter3",
+    "pot-ink"
+   ],
+   "sha256": "a7a20b213d4dc6e1f1195932c32db22d754ee36b28728390a7bacb34ef394b49",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same pale butter yellow plate. Only the pot candle on the plate is another one: the dark ink blue pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that ink blue with no yellow left on it, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  },
+  {
+   "file": "duo-ink-rose.png",
+   "shows": "pair-ink-rose",
+   "pictures": [
+    "pair-ink-rose"
+   ],
+   "tool": "Higgsfield (connector)",
+   "model": "nano_banana_3",
+   "job": "daa30050-cd6f-4396-adb8-ce552885f6e0",
+   "date": "2026-12-24",
+   "resolution": "2k",
+   "references": [
+    "duo-butter-rose3",
+    "pot-ink"
+   ],
+   "sha256": "a0a350799b3fa3b06cf6bcb5f5dcb11b3a95495990dd6397d3900bfb4b5f9a65",
+   "prompt": "The first picture again, exactly the same composition, camera, linen, folds, light, shadow, crop and the same dusty pink plate. Only the pot candle on the plate is another one: the dark ink blue pot from the second picture, the identical lobed design at exactly the same place and size as the yellow pot, glazed only in that ink blue with no yellow left anywhere, the same ivory wax and wick. Real catalogue photograph. No text, no letters, no logo, no other objects."
+  }
+ ]
+}
